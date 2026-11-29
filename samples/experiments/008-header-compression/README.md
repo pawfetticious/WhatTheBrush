@@ -38,3 +38,33 @@ decompressed = zlib.decompress(data[8:], wbits=-15)
 - ibisPaint version: 1.4.1.6.0
 
 status: compression method and stream offset confirmed for tested samples.
+
+## experiment 008-B — header variants
+
+two different IPBZ headers were observed:
+
+| header | samples | decoded size |
+|---|---:|---:|
+| `4950425A00022344` | 35 | 384–682 bytes |
+| `4950425A0001FC34` | 1 | 308 bytes |
+
+both variants support raw DEFLATE decompression starting at offset `0x08`.
+
+### hypothesis
+
+the differing header values may indicate different serialization versions.
+
+### limitations
+
+the original hb brush requires authentication to be imported. therefore, controlled import and re-export testing could not be completed.
+
+the meaning of the header values remains unconfirmed.
+
+### evidence
+
+- `results.json`
+- `ipbz_inspector.py`
+- original QR samples
+- extracted and decompressed binary files
+
+status: header variants observed; version hypothesis unconfirmed.
