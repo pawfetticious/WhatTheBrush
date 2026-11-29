@@ -4,7 +4,7 @@
 
 hai hello im rory,, im an artist and a developer who suddenly got the great idea of *what if i figure out and document how ibispaint stores and reads brush qrs.*
 
-this originally started bcuz im working on a fork of [procraft](PROCRAFT_REPO_URL) named.... [rigcraft](RIGCRAFT_REPO_URL) which allows you to rig (some features are still basic or experimental..) and i wanted to add ibis paint brushes to my fork since ibis paint has some great brushes btw...
+this originally started bcuz im working on a fork of [procraft](https://github.com/artcraft-android/procraft) named.... [rigcraft](https://github.com/pawfetticious/rigcraft) which allows you to rig (some features are still basic or experimental..) and i wanted to add ibis paint brushes to my fork since ibis paint has some great brushes btw...
 
 but sadly ibis paint is not open source.... so then.. the nightmare began.
 
