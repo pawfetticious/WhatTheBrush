@@ -31,6 +31,27 @@ importing and re-exporting the tested brush changes its binary representation de
 
 the purpose of the field at offset 0x0F is currently unknown.
 
+## experiment 006-B — investigating the incremental field
+
+the previously re-exported brush was imported and exported once again.
+
+the four bytes starting at offset 0x0C were compared across all three samples:
+
+| sample | hexadecimal | big-endian integer |
+|---|---|---:|
+| original | 00 00 27 13 | 10003 |
+| first import | 00 00 27 14 | 10004 |
+| second import | 00 00 27 15 | 10005 |
+
+all three decompressed samples are 384 bytes long.
+
+only the byte at offset 0x0F changes between consecutive samples.
+
+the observed values increase by one after each import.
+
+this field might represent an incremental brush identifier rather than an import counter.
+
+status: incremental behavior confirmed for tested samples. exact field purpose remains a hypothesis.
 it might be an import counter or another metadata field, but further testing is required.
 
 status: confirmed for the tested samples.
