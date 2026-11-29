@@ -56,4 +56,29 @@ it might be an import counter or another metadata field, but further testing is 
 
 status: confirmed for the tested samples.
 
+## experiment 006-C — reimporting the original brush
+
+the original QR containing the value 10003 was imported again instead of importing the latest export.
+
+### results
+
+| sample | offset 0x0C–0x0F | decimal value |
+|---|---|---:|
+| original | 00 00 27 13 | 10003 |
+| first import | 00 00 27 14 | 10004 |
+| second import | 00 00 27 15 | 10005 |
+| original reimported | 00 00 27 16 | 10006 |
+
+all decompressed samples contain 384 bytes.
+
+only offset 0x0F differs between the original and the latest sample.
+
+### conclusion
+
+the value appears to be assigned by ibispaint during import rather than incremented directly from the imported QR's existing value.
+
+this supports the hypothesis that the field represents an incremental brush identifier.
+
+the exact purpose and full width of the field remain under investigation.
+
 ibispaint version: TBD.
