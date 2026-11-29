@@ -94,7 +94,7 @@ these initial observations are partially based on previous research and still ne
 
 - [x] whether exporting the exact same brush twice produces identical binary data.
 - [ ] whether modifying and recompressing the binary data produces a valid, importable brush qr.
-- [ ] whether importing and re-exporting a brush changes its binary representation.
+- [X] whether importing and re-exporting a brush changes its binary representation.
 
 oh god what did i get myself into.
 
