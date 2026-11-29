@@ -62,3 +62,9 @@ only the byte at offset 0x0F changes between consecutive samples.
 the incremental allocation appears to persist across application sessions.
 
 this provides further evidence for the brush identifier hypothesis, although the exact purpose of the field remains unconfirmed.
+
+## testing environment
+
+- platform: Windows
+- ibisPaint version: 1.4.1.6.0
+- brush format: IPBZ
