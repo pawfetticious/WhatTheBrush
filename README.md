@@ -80,7 +80,7 @@ these initial observations are partially based on previous research and still ne
 
 #### strings nd metadata
 
-- [ ] how the brush name nd its length r stored.
+- [x] how the brush name nd its length r stored.
 - [x] how unicode characters in brush names are encoded.
 - [ ] whether the qr data contains unique brush identifiers.
 
