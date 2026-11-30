@@ -45,56 +45,60 @@ based on previous research and observations i made throughout of the investigati
 this is what the brush name looks like when represented in hexadecimal... surprisingly readable compared to the rest of this mess. (ITS A MOCK EXAMPLE OF HOW IT WOULD LOOK WHEN DECOMPRESSED)
 
 these initial observations are partially based on previous research and still need to be independently verified.
-
 ### things being investigated:
+
+**research status:**
+- 🟢 confirmed — verified nd reproducible.
+- 🟡 partial — some findings have been confirmed, but further investigation is needed.
+- ⚪ pending — not investigated yet or insufficient evidence.
 
 #### header nd compression
 
-- [ ] the exact structure nd length of the **IPBZ** header.
-- [ ] where the compressed data actually begins.
-- [ ] whether the header stores the compressed or decompressed data size.
-- [ ] whether the compressed data contains a checksum or any kind of integrity verification.
+- 🟡 the exact structure nd length of the **IPBZ** header. (8-byte header observed, 2 variants identified; experiments 008–008-B.)
+- 🟢 where the compressed data actually begins. (offset `0x08`, raw DEFLATE; experiment 008.)
+- 🟡 whether the header stores the compressed or decompressed data size. (no direct size relationship observed in the external header; internal length fields identified in experiment 009.)
+- ⚪ whether the compressed data contains a checksum or any kind of integrity verification.
 
 #### binary structure
 
-- [ ] how numerical values r stored (floats? integers? who knows..).
-- [ ] the byte order (little endian or big endian).
-- [ ] whether numerical values have a fixed or variable length.
-- [ ] whether the format uses a fixed structure or a serialization system.
-- [ ] whether some bytes are reserved, padding or constant values.
-- [ ] whether different brush types contain optional fields.
+- 🟡 how numerical values r stored (floats? integers? who knows..). (32-bit integers nd IEEE 754 float32 observed; experiments 009–011.)
+- 🟢 the byte order (little endian or big endian). (big endian confirmed for tested numerical fields.)
+- 🟡 whether numerical values have a fixed or variable length. (multiple fixed-width 32-bit fields identified.)
+- 🟡 whether the format uses a fixed structure or a serialization system. (shared binary regions nd length-related fields identified; experiment 009.)
+- 🟡 whether some bytes are reserved, padding or constant values. (constant byte sequences observed at `0x00–0x03` nd `0x08–0x0B`; experiment 010.)
+- ⚪ whether different brush types contain optional fields.
 
 #### brush parameters
 
-- [ ] the offsets corresponding to each individual brush parameter..
-- [ ] how percentages, angles, nd other numerical settings r represented.
-- [ ] how toggles such as antialiasing r stored.
-- [ ] whether toggles are stored as individual bytes or packed into bit flags.
-- [ ] whether certain parameters depend on other parameters being enabled.
-- [ ] how pressure sensitivity nd brush dynamics are stored.
+- 🟡 the offsets corresponding to each individual brush parameter.. (initial opacity mapped to `0x24–0x27`; experiment 011.)
+- 🟡 how percentages, angles, nd other numerical settings r represented. (normalized float32 confirmed for initial opacity; experiment 011.)
+- 🟡 how toggles such as antialiasing r stored. (preliminary observations; pending reverification.)
+- 🟡 whether toggles are stored as individual bytes or packed into bit flags. (candidate bit flags identified; pending reverification.)
+- ⚪ whether certain parameters depend on other parameters being enabled.
+- ⚪ how pressure sensitivity nd brush dynamics are stored.
 
 #### shapes, patterns nd textures
 
-- [ ] how brush shapes, patterns nd textures r referenced.
-- [ ] whether custom textures are embedded in the data or referenced through internal IDs.
+- ⚪ how brush shapes, patterns nd textures r referenced.
+- ⚪ whether custom textures are embedded in the data or referenced through internal IDs.
 
 #### strings nd metadata
 
-- [x] how the brush name nd its length r stored.
-- [x] how unicode characters in brush names are encoded.
-- [x] whether the qr data contains unique brush identifiers.
+- 🟡 how the brush name nd its length r stored. (candidate 16-bit big-endian byte length followed by string data; experiments 002–004, pending reverification.)
+- 🟡 how unicode characters in brush names are encoded. (CESU-8 / modified UTF-8 candidate; experiment 003, pending reverification.)
+- 🟡 whether the qr data contains unique brush identifiers. (candidate instance ID at `0x0C` nd base brush ID at `0x10`; experiments 006–007 nd 010–011. global uniqueness remains unconfirmed.)
 
 #### compatibility nd version differences
 
-- [ ] whether the binary structure changes depending on brush type or ibispaint ver.
-- [ ] whether the format contains undocumented or legacy brush parameters.
-- [ ] how ibispaint handles unknown or unsupported parameter values.
+- 🟡 whether the binary structure changes depending on brush type or ibispaint ver. (2 external header variants nd different binary lengths observed; experiments 008–009.)
+- ⚪ whether the format contains undocumented or legacy brush parameters.
+- ⚪ how ibispaint handles unknown or unsupported parameter values.
 
 #### encoding, decoding nd validation
 
-- [x] whether exporting the exact same brush twice produces identical binary data.
-- [ ] whether modifying and recompressing the binary data produces a valid, importable brush qr.
-- [X] whether importing and re-exporting a brush changes its binary representation.
+- 🟡 whether exporting the exact same brush twice produces identical binary data. (identical sample hashes observed; controlled export test pending reverification.)
+- ⚪ whether modifying and recompressing the binary data produces a valid, importable brush qr.
+- 🟢 whether importing and re-exporting a brush changes its binary representation. (changes observed in the candidate instance identifier; experiments 006–007.)
 
 oh god what did i get myself into.
 
