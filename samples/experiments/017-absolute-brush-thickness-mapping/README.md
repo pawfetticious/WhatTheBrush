@@ -58,9 +58,3 @@ the field at `0x14` represents absolute brush thickness in pixels for the tested
 both reading and modification were successfully demonstrated.
 
 compatibility with other IPBZ variants remains untested.
-
-## important scientific announcement
-
-the tuik has successfully acquired a thickness of 17.5 pixels.
-
-we are NOT spreading hexadecimal misinformation here.
