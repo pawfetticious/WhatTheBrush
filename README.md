@@ -70,8 +70,8 @@ these initial observations are partially based on previous research and still ne
 
 #### brush parameters
 
-- 🟡 the offsets corresponding to each individual brush parameter.. (initial opacity mapped to `0x24–0x27`; experiment 011.)
-- 🟡 how percentages, angles, nd other numerical settings r represented. (normalized float32 confirmed for initial opacity; experiment 011.)
+- 🟡 the offsets corresponding to each individual brush parameter.. (initial opacity at `0x24` nd initial thickness at `0x1C`; experiments 011–012 nd 016.)
+- 🟡 how percentages, angles, nd other numerical settings r represented. (normalized float32 observed for initial opacity nd initial thickness.)
 - 🟡 how toggles such as antialiasing r stored. (preliminary observations; pending reverification.)
 - 🟡 whether toggles are stored as individual bytes or packed into bit flags. (candidate bit flags identified; pending reverification.)
 - ⚪ whether certain parameters depend on other parameters being enabled.
