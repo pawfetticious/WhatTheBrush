@@ -1,0 +1,420 @@
+[
+  {
+    "sha256": "1e3925e243c89f2ef12c1b24c9c968474a21155cc82566d45f1db2fe7838fce4",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/JAJAJAJAJAJAJJAJAJAJA.bin"
+    ],
+    "length": 8,
+    "name": "TEST 007",
+    "hex": "5445535420303037",
+    "offset": 198
+  },
+  {
+    "sha256": "8ba27ec347c619ea9f349c39d10580e3f7b50cc95bb3c9538577d1d71ccb59d8",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/TEST 007_20261129181843.bin"
+    ],
+    "length": 8,
+    "name": "TEST 007",
+    "hex": "5445535420303037",
+    "offset": 198
+  },
+  {
+    "sha256": "903db0ed5df34fdc7b7c8362ae6126f94c0d4f70fc6fe9411112693891aed689",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/TEST 007_20261129182137.bin"
+    ],
+    "length": 8,
+    "name": "TEST 007",
+    "hex": "5445535420303037",
+    "offset": 198
+  },
+  {
+    "sha256": "8a56a592d5fc831825c43edea859fa388f2ae547217e5ea4cc791a6ff93b5931",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa_20261129175026(1).bin"
+    ],
+    "length": 300,
+    "name": "\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8\ud83c\udfa8",
+    "hex": "eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8eda0bcedbea8",
+    "offset": 198
+  },
+  {
+    "sha256": "e5d4a9f9a8710fe4d3d06e45443a1bbfdc73a0c618d2883393d878c0bc537aef",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa_20261129175026.bin"
+    ],
+    "length": 50,
+    "name": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "hex": "6161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161616161",
+    "offset": 198
+  },
+  {
+    "sha256": "5fa09fe9af46a82922ec715b00e13362d018fa828ce849321828dc633695ef90",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/ha.bin",
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(10).bin",
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(20261129-222758).bin",
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129172739.bin",
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129172745.bin",
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/helloimrory.bin",
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/rory\u00f1.bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "01dd421162490b585fc25cc7254de57413492eaff63fcf04742a47b55a13baa7",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/ha_20261129173814.bin"
+    ],
+    "length": 2,
+    "name": "ha",
+    "hex": "6861",
+    "offset": 198
+  },
+  {
+    "sha256": "ce387f3bec183c46830ec4253d7ee62772742329a007a0cc491452f7b36032b3",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(1).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "d8af69186776931b545b34487a6e57f364be458531cf99b0ec29b621428b04a1",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(2).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "4118709b4c1a7d971a98abcbdfad98e7f5015690d7dc5e5f944e480f6f6635fe",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(3).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "1425a172c73af38244fcee4203af03a987ee13cbee83bccbcd5e610d66ba9091",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(4).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "267ed6a9d39044339c53100db16e38bb85982e3ab1f10dd4db05c0d04b221a68",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(5).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "0d3d273e0e215fd951bd91e0d3368c0705e43d9b839c03043254ea0add70b50f",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(6).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "f1a8d2b84eb3ebe84d262dd3ab6ca1d92917fcc0fe57dadb0ca2d9fa39174781",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(7).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "7cd2dc0dfb7a0a3cecf03d5b73b31f1a93757b6c2d30b68b228765f50e3a4490",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(8).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "6e128fb7bd9f5466b3c7d529c76401d324fe9ea7ca17a3621ad8432fd8c16e11",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747(9).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "789287e6124c2b175d3ab63d9b4a96cfa8cb44706ea50b0f48741c1f2065ac5d",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129160747.bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "0d5f3adc8b2ce57d9a4c888e995f0e21a59b6b6fb3a3e977549c652201372b19",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129161943.bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "fe2f94aaccf83dfe94bf5f04bdac11869350c13a330536a47c4121de8cd97a8f",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129180229(1).bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "4c4f0183972bfeaad147a117835c36685ba5e2b45bf81ed3134548b6705e5fa0",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129180229.bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "14dea9cca01b2ea9b802fa865de386655cdd0777010fa3887b8926b00584cf1b",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129181007(1).bin",
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/hb_20261129181007.bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "b50e1b674f32c64a8b39c5124f62cfeb3069586f7dfc547a02a090e7302939b4",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/helloimrory_20261129173831.bin"
+    ],
+    "length": 11,
+    "name": "helloimrory",
+    "hex": "68656c6c6f696d726f7279",
+    "offset": 198
+  },
+  {
+    "sha256": "a83e67a5e2be9277a16d9450519c71d399b50317bd65050b05c855e7a8bb8002",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/pilintriste(1).bin",
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/pilintriste.bin"
+    ],
+    "length": 2,
+    "name": "hb",
+    "hex": "6862",
+    "offset": 198
+  },
+  {
+    "sha256": "65ecd868d6ea046c785de2bff72f71d2dd4446cfcfa049f67e39cb95e9effc59",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/rory\u00f1_20261129173843.bin"
+    ],
+    "length": 6,
+    "name": "rory\u00f1",
+    "hex": "726f7279c3b1",
+    "offset": 198
+  },
+  {
+    "sha256": "40317b4d43389da3e05859dc093590710898f2680e6f98c809b1e2d748309138",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/rory\u732b_20261129174621.bin"
+    ],
+    "length": 7,
+    "name": "rory\u732b",
+    "hex": "726f7279e78cab",
+    "offset": 198
+  },
+  {
+    "sha256": "5de8ccc1cb53c486b9804d1bdc323adff7c4de5ebfa9df6584838c77aa3ba652",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/rory\ud83c\udfa8_20261129174558.bin"
+    ],
+    "length": 10,
+    "name": "rory\ud83c\udfa8",
+    "hex": "726f7279eda0bcedbea8",
+    "offset": 198
+  },
+  {
+    "sha256": "88fd77b3a0feb159a571696768262165251d79be92cee3c857474a7f73d1d28b",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/009-binary-structure/decoded/\u6211\u662f\u5929\u624d_20261129181335.bin"
+    ],
+    "length": 12,
+    "name": "\u6211\u662f\u5929\u624d",
+    "hex": "e68891e698afe5a4a9e6898d",
+    "offset": 198
+  },
+  {
+    "sha256": "b54ebfdcfaf389114a492bef7e6662985c8524bf6c564a7661cc56712f2b9572",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/012-encoding-roundtrip/modified73.bin"
+    ],
+    "length": 8,
+    "name": "TEST 011",
+    "hex": "5445535420303131",
+    "offset": 198
+  },
+  {
+    "sha256": "a73cb8e602c0d57d4b72135fa985a7bace4b3a0a2bf4fac1e3f4ef1b078f3d9f",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/013-numerical-parameter-mapping/decoded/angle180.bin"
+    ],
+    "length": 8,
+    "name": "TEST 013",
+    "hex": "5445535420303133",
+    "offset": 198
+  },
+  {
+    "sha256": "6c774992bbef202dc09ab0908b3f699e9eb583852cbe528d9a865f21bcd243a0",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/013-numerical-parameter-mapping/decoded/angle80.bin"
+    ],
+    "length": 8,
+    "name": "TEST 013",
+    "hex": "5445535420303133",
+    "offset": 198
+  },
+  {
+    "sha256": "9c948d0e46c13fddcfcf75119f3d86a18d163bd0c0d52e7bf57bef49fceb9fe4",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/013-numerical-parameter-mapping/decoded/baseline.bin"
+    ],
+    "length": 8,
+    "name": "TEST 013",
+    "hex": "5445535420303133",
+    "offset": 198
+  },
+  {
+    "sha256": "a36322306ab32ed26decdda789bcaa32e4992bf34ad44d806aaaf1ab3b772cfa",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/013-numerical-parameter-mapping/decoded/pattern50.bin"
+    ],
+    "length": 8,
+    "name": "TEST 013",
+    "hex": "5445535420303133",
+    "offset": 198
+  },
+  {
+    "sha256": "cf4c817efd7d068804e04b62f585759e055faf3e37bf67eb19a45db91e4b2a00",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/013-numerical-parameter-mapping/decoded/pattern75.bin"
+    ],
+    "length": 8,
+    "name": "TEST 013",
+    "hex": "5445535420303133",
+    "offset": 198
+  },
+  {
+    "sha256": "9f1d4910dc6883727d49e379c18e45a8772ee53c5aaac47496b9d5d15a632852",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/013-numerical-parameter-mapping/decoded/spacing50.bin"
+    ],
+    "length": 8,
+    "name": "TEST 013",
+    "hex": "5445535420303133",
+    "offset": 198
+  },
+  {
+    "sha256": "f04c6f4e04c7dab35aceef491cec9a60997285f5e5f26f90ef78ef8436acb8d4",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/013-numerical-parameter-mapping/decoded/spacing75.bin"
+    ],
+    "length": 8,
+    "name": "TEST 013",
+    "hex": "5445535420303133",
+    "offset": 198
+  },
+  {
+    "sha256": "c8100bfc1f1e62eb73a2d44106b2ec9a9a71b05ccd25d7a9b9aa1a24acf4ca9f",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/014-boolean-bit-flag-mapping/decoded/antialiasing.bin"
+    ],
+    "length": 8,
+    "name": "TEST 014",
+    "hex": "5445535420303134",
+    "offset": 198
+  },
+  {
+    "sha256": "28b9bc040c925209af9e04edbc78cceabe1f2b16bad34f5cadfc3d8813260d14",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/014-boolean-bit-flag-mapping/decoded/baseline.bin"
+    ],
+    "length": 8,
+    "name": "TEST 014",
+    "hex": "5445535420303134",
+    "offset": 198
+  },
+  {
+    "sha256": "69f3ed499fce082e91f720999ae21d81a7fb08eb48f6c7c39c80be2c72e21693",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/014-boolean-bit-flag-mapping/decoded/combined.bin"
+    ],
+    "length": 8,
+    "name": "TEST 014",
+    "hex": "5445535420303134",
+    "offset": 198
+  },
+  {
+    "sha256": "84a1322ea5bc33410cb999df2c277f3179b861ef7a202ce2a8d5a2dcebc23794",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/014-boolean-bit-flag-mapping/decoded/reduceopacity.bin"
+    ],
+    "length": 8,
+    "name": "TEST 014",
+    "hex": "5445535420303134",
+    "offset": 198
+  },
+  {
+    "sha256": "b5d70a42df5dfb3b11140e67422b6b81c690cbc75b41685f140b837f5e6193ac",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/014-boolean-bit-flag-mapping/decoded/rotation.bin"
+    ],
+    "length": 8,
+    "name": "TEST 014",
+    "hex": "5445535420303134",
+    "offset": 198
+  },
+  {
+    "sha256": "5ba4ae559a7a25f169d841cfcb4aa17f7ff3f73712ea955b879fd8742e866c22",
+    "paths": [
+      "WhatTheBrush-main/samples/experiments/014-boolean-bit-flag-mapping/decoded/saturation.bin"
+    ],
+    "length": 8,
+    "name": "TEST 014",
+    "hex": "5445535420303134",
+    "offset": 198
+  }
+]
