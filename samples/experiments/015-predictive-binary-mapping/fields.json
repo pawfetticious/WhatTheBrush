@@ -1,0 +1,3433 @@
+[
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 0,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "01000202",
+        "count": 41,
+        "uint32": 16777730,
+        "int32": 16777730,
+        "float32": 2.3511327551267076e-38
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 4,
+    "distinct": 9,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000174",
+        "count": 17,
+        "uint32": 372,
+        "int32": 372,
+        "float32": 5.2128302872883195e-43
+      },
+      {
+        "hex": "00000178",
+        "count": 1,
+        "uint32": 376,
+        "int32": 376,
+        "float32": 5.268882225861312e-43
+      },
+      {
+        "hex": "00000179",
+        "count": 1,
+        "uint32": 377,
+        "int32": 377,
+        "float32": 5.28289521050456e-43
+      },
+      {
+        "hex": "0000017a",
+        "count": 17,
+        "uint32": 378,
+        "int32": 378,
+        "float32": 5.2969081951478085e-43
+      },
+      {
+        "hex": "0000017c",
+        "count": 1,
+        "uint32": 380,
+        "int32": 380,
+        "float32": 5.324934164434305e-43
+      },
+      {
+        "hex": "0000017d",
+        "count": 1,
+        "uint32": 381,
+        "int32": 381,
+        "float32": 5.338947149077553e-43
+      },
+      {
+        "hex": "0000017e",
+        "count": 1,
+        "uint32": 382,
+        "int32": 382,
+        "float32": 5.352960133720801e-43
+      },
+      {
+        "hex": "000001a4",
+        "count": 1,
+        "uint32": 420,
+        "int32": 420,
+        "float32": 5.885453550164232e-43
+      },
+      {
+        "hex": "0000029e",
+        "count": 1,
+        "uint32": 670,
+        "int32": 670,
+        "float32": 9.388699710976274e-43
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 8,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00020000",
+        "count": 41,
+        "uint32": 131072,
+        "int32": 131072,
+        "float32": 1.8367099231598242e-40
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 12,
+    "distinct": 11,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000001",
+        "count": 13,
+        "uint32": 1,
+        "int32": 1,
+        "float32": 1.401298464324817e-45
+      },
+      {
+        "hex": "00002710",
+        "count": 19,
+        "uint32": 10000,
+        "int32": 10000,
+        "float32": 1.401298464324817e-41
+      },
+      {
+        "hex": "00002713",
+        "count": 1,
+        "uint32": 10003,
+        "int32": 10003,
+        "float32": 1.4017188538641145e-41
+      },
+      {
+        "hex": "00002714",
+        "count": 1,
+        "uint32": 10004,
+        "int32": 10004,
+        "float32": 1.401858983710547e-41
+      },
+      {
+        "hex": "00002715",
+        "count": 1,
+        "uint32": 10005,
+        "int32": 10005,
+        "float32": 1.4019991135569795e-41
+      },
+      {
+        "hex": "00002716",
+        "count": 1,
+        "uint32": 10006,
+        "int32": 10006,
+        "float32": 1.402139243403412e-41
+      },
+      {
+        "hex": "00002717",
+        "count": 1,
+        "uint32": 10007,
+        "int32": 10007,
+        "float32": 1.4022793732498444e-41
+      },
+      {
+        "hex": "00002718",
+        "count": 1,
+        "uint32": 10008,
+        "int32": 10008,
+        "float32": 1.402419503096277e-41
+      },
+      {
+        "hex": "00002719",
+        "count": 1,
+        "uint32": 10009,
+        "int32": 10009,
+        "float32": 1.4025596329427094e-41
+      },
+      {
+        "hex": "0000271a",
+        "count": 1,
+        "uint32": 10010,
+        "int32": 10010,
+        "float32": 1.402699762789142e-41
+      },
+      {
+        "hex": "0000271b",
+        "count": 1,
+        "uint32": 10011,
+        "int32": 10011,
+        "float32": 1.4028398926355744e-41
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 16,
+    "distinct": 4,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000001",
+        "count": 14,
+        "uint32": 1,
+        "int32": 1,
+        "float32": 1.401298464324817e-45
+      },
+      {
+        "hex": "0000000f",
+        "count": 23,
+        "uint32": 15,
+        "int32": 15,
+        "float32": 2.1019476964872256e-44
+      },
+      {
+        "hex": "000000a9",
+        "count": 3,
+        "uint32": 169,
+        "int32": 169,
+        "float32": 2.368194404708941e-43
+      },
+      {
+        "hex": "00000139",
+        "count": 1,
+        "uint32": 313,
+        "int32": 313,
+        "float32": 4.3860641933366774e-43
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 20,
+    "distinct": 3,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "40400000",
+        "count": 17,
+        "uint32": 1077936128,
+        "int32": 1077936128,
+        "float32": 3.0
+      },
+      {
+        "hex": "41200000",
+        "count": 23,
+        "uint32": 1092616192,
+        "int32": 1092616192,
+        "float32": 10.0
+      },
+      {
+        "hex": "43320000",
+        "count": 1,
+        "uint32": 1127350272,
+        "int32": 1127350272,
+        "float32": 178.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 24,
+    "distinct": 3,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "41f00000",
+        "count": 17,
+        "uint32": 1106247680,
+        "int32": 1106247680,
+        "float32": 30.0
+      },
+      {
+        "hex": "42f00000",
+        "count": 23,
+        "uint32": 1123024896,
+        "int32": 1123024896,
+        "float32": 120.0
+      },
+      {
+        "hex": "46800000",
+        "count": 1,
+        "uint32": 1182793728,
+        "int32": 1182793728,
+        "float32": 16384.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 28,
+    "distinct": 4,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 25,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3ea8f5c3",
+        "count": 1,
+        "uint32": 1051260355,
+        "int32": 1051260355,
+        "float32": 0.33000001311302185
+      },
+      {
+        "hex": "3f800000",
+        "count": 12,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      },
+      {
+        "hex": "40000000",
+        "count": 3,
+        "uint32": 1073741824,
+        "int32": 1073741824,
+        "float32": 2.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 32,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 40,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3e6b851f",
+        "count": 1,
+        "uint32": 1047233823,
+        "int32": 1047233823,
+        "float32": 0.23000000417232513
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 36,
+    "distinct": 4,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3c23d70a",
+        "count": 23,
+        "uint32": 1008981770,
+        "int32": 1008981770,
+        "float32": 0.009999999776482582
+      },
+      {
+        "hex": "3f3ae148",
+        "count": 1,
+        "uint32": 1060823368,
+        "int32": 1060823368,
+        "float32": 0.7300000190734863
+      },
+      {
+        "hex": "3f800000",
+        "count": 16,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      },
+      {
+        "hex": "40000000",
+        "count": 1,
+        "uint32": 1073741824,
+        "int32": 1073741824,
+        "float32": 2.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 40,
+    "distinct": 3,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3c23d70a",
+        "count": 23,
+        "uint32": 1008981770,
+        "int32": 1008981770,
+        "float32": 0.009999999776482582
+      },
+      {
+        "hex": "3f800000",
+        "count": 17,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      },
+      {
+        "hex": "40000000",
+        "count": 1,
+        "uint32": 1073741824,
+        "int32": 1073741824,
+        "float32": 2.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 44,
+    "distinct": 5,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 16,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3dcccccd",
+        "count": 1,
+        "uint32": 1036831949,
+        "int32": 1036831949,
+        "float32": 0.10000000149011612
+      },
+      {
+        "hex": "42a00000",
+        "count": 1,
+        "uint32": 1117782016,
+        "int32": 1117782016,
+        "float32": 80.0
+      },
+      {
+        "hex": "42b40000",
+        "count": 1,
+        "uint32": 1119092736,
+        "int32": 1119092736,
+        "float32": 90.0
+      },
+      {
+        "hex": "43340000",
+        "count": 22,
+        "uint32": 1127481344,
+        "int32": 1127481344,
+        "float32": 180.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 48,
+    "distinct": 5,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3d8f5c29",
+        "count": 1,
+        "uint32": 1032805417,
+        "int32": 1032805417,
+        "float32": 0.07000000029802322
+      },
+      {
+        "hex": "3deb851f",
+        "count": 1,
+        "uint32": 1038845215,
+        "int32": 1038845215,
+        "float32": 0.11500000208616257
+      },
+      {
+        "hex": "3e6147ae",
+        "count": 11,
+        "uint32": 1046562734,
+        "int32": 1046562734,
+        "float32": 0.2199999988079071
+      },
+      {
+        "hex": "3f000000",
+        "count": 23,
+        "uint32": 1056964608,
+        "int32": 1056964608,
+        "float32": 0.5
+      },
+      {
+        "hex": "3f400000",
+        "count": 5,
+        "uint32": 1061158912,
+        "int32": 1061158912,
+        "float32": 0.75
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 52,
+    "distinct": 5,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3ed70a3d",
+        "count": 2,
+        "uint32": 1054280253,
+        "int32": 1054280253,
+        "float32": 0.41999998688697815
+      },
+      {
+        "hex": "3f000000",
+        "count": 1,
+        "uint32": 1056964608,
+        "int32": 1056964608,
+        "float32": 0.5
+      },
+      {
+        "hex": "3f400000",
+        "count": 1,
+        "uint32": 1061158912,
+        "int32": 1061158912,
+        "float32": 0.75
+      },
+      {
+        "hex": "3f4ccccd",
+        "count": 21,
+        "uint32": 1061997773,
+        "int32": 1061997773,
+        "float32": 0.800000011920929
+      },
+      {
+        "hex": "3f800000",
+        "count": 16,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 56,
+    "distinct": 10,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "a8101011",
+        "count": 5,
+        "uint32": 2819624977,
+        "int32": -1475342319,
+        "float32": -7.997089623813184e-15
+      },
+      {
+        "hex": "a8101012",
+        "count": 1,
+        "uint32": 2819624978,
+        "int32": -1475342318,
+        "float32": -7.997090470846131e-15
+      },
+      {
+        "hex": "a8101013",
+        "count": 1,
+        "uint32": 2819624979,
+        "int32": -1475342317,
+        "float32": -7.997091317879079e-15
+      },
+      {
+        "hex": "a8101016",
+        "count": 16,
+        "uint32": 2819624982,
+        "int32": -1475342314,
+        "float32": -7.99709385897792e-15
+      },
+      {
+        "hex": "a820101d",
+        "count": 1,
+        "uint32": 2820673565,
+        "int32": -1474293731,
+        "float32": -8.885278207908676e-15
+      },
+      {
+        "hex": "a820121a",
+        "count": 2,
+        "uint32": 2820674074,
+        "int32": -1474293222,
+        "float32": -8.885709347678829e-15
+      },
+      {
+        "hex": "a820121c",
+        "count": 1,
+        "uint32": 2820674076,
+        "int32": -1474293220,
+        "float32": -8.885711041744723e-15
+      },
+      {
+        "hex": "a820121d",
+        "count": 12,
+        "uint32": 2820674077,
+        "int32": -1474293219,
+        "float32": -8.88571188877767e-15
+      },
+      {
+        "hex": "a820121e",
+        "count": 1,
+        "uint32": 2820674078,
+        "int32": -1474293218,
+        "float32": -8.885712735810618e-15
+      },
+      {
+        "hex": "a820121f",
+        "count": 1,
+        "uint32": 2820674079,
+        "int32": -1474293217,
+        "float32": -8.885713582843565e-15
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 60,
+    "distinct": 3,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 23,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3dcccccd",
+        "count": 3,
+        "uint32": 1036831949,
+        "int32": 1036831949,
+        "float32": 0.10000000149011612
+      },
+      {
+        "hex": "3f800000",
+        "count": 15,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 64,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 18,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3f800000",
+        "count": 23,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 68,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 40,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3f800000",
+        "count": 1,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 72,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 40,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3f028f5c",
+        "count": 1,
+        "uint32": 1057132380,
+        "int32": 1057132380,
+        "float32": 0.5099999904632568
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 76,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 18,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3eb33333",
+        "count": 23,
+        "uint32": 1051931443,
+        "int32": 1051931443,
+        "float32": 0.3499999940395355
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 80,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 84,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 41,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 88,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 92,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 96,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 100,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 104,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 108,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 112,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 116,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 120,
+    "distinct": 3,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 17,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "bed1eb85",
+        "count": 23,
+        "uint32": 3201428357,
+        "int32": -1093538939,
+        "float32": -0.4099999964237213
+      },
+      {
+        "hex": "bf3ae148",
+        "count": 1,
+        "uint32": 3208307016,
+        "int32": -1086660280,
+        "float32": -0.7300000190734863
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 124,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 40,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3f170a3d",
+        "count": 1,
+        "uint32": 1058474557,
+        "int32": 1058474557,
+        "float32": 0.5899999737739563
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 128,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 18,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3f0a3d71",
+        "count": 23,
+        "uint32": 1057635697,
+        "int32": 1057635697,
+        "float32": 0.5400000214576721
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 132,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 136,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 41,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 140,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 144,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 18,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3f4f5c29",
+        "count": 23,
+        "uint32": 1062165545,
+        "int32": 1062165545,
+        "float32": 0.8100000023841858
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 148,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 18,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3dcccccd",
+        "count": 23,
+        "uint32": 1036831949,
+        "int32": 1036831949,
+        "float32": 0.10000000149011612
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 152,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3e99999a",
+        "count": 12,
+        "uint32": 1050253722,
+        "int32": 1050253722,
+        "float32": 0.30000001192092896
+      },
+      {
+        "hex": "3f800000",
+        "count": 29,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 156,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000010",
+        "count": 41,
+        "uint32": 16,
+        "int32": 16,
+        "float32": 2.2420775429197073e-44
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 160,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "b0e83936",
+        "count": 18,
+        "uint32": 2968009014,
+        "int32": -1326958282,
+        "float32": -1.6896481991324208e-09
+      },
+      {
+        "hex": "de924605",
+        "count": 23,
+        "uint32": 3734128133,
+        "int32": -560839163,
+        "float32": -5.270058737732682e+18
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 164,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "69c5dbd4",
+        "count": 18,
+        "uint32": 1774574548,
+        "int32": 1774574548,
+        "float32": 2.9899561929196753e+25
+      },
+      {
+        "hex": "e3458c39",
+        "count": 23,
+        "uint32": 3812985913,
+        "int32": -481981383,
+        "float32": -3.644112689759764e+21
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 168,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "84f45440",
+        "count": 18,
+        "uint32": 2230604864,
+        "int32": -2064362432,
+        "float32": -5.744149572564074e-36
+      },
+      {
+        "hex": "eec7df2b",
+        "count": 23,
+        "uint32": 4006076203,
+        "int32": -288891093,
+        "float32": -3.0928655236990247e+28
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 172,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "5e22dbdf",
+        "count": 23,
+        "uint32": 1579342815,
+        "int32": 1579342815,
+        "float32": 2.9338046112842383e+18
+      },
+      {
+        "hex": "91f27a46",
+        "count": 18,
+        "uint32": 2448587334,
+        "int32": -1846379962,
+        "float32": -3.8256224636595983e-28
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 176,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000010",
+        "count": 41,
+        "uint32": 16,
+        "int32": 16,
+        "float32": 2.2420775429197073e-44
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 180,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "a54f0041",
+        "count": 18,
+        "uint32": 2773418049,
+        "int32": -1521549247,
+        "float32": -1.795447400314366e-16
+      },
+      {
+        "hex": "c89e965e",
+        "count": 23,
+        "uint32": 3365836382,
+        "int32": -929130914,
+        "float32": -324786.9375
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 184,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "4c9995c5",
+        "count": 23,
+        "uint32": 1285133765,
+        "int32": 1285133765,
+        "float32": 80522792.0
+      },
+      {
+        "hex": "a9e15b05",
+        "count": 18,
+        "uint32": 2850118405,
+        "int32": -1444848891,
+        "float32": -1.0007796593389587e-13
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 188,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "0f25c463",
+        "count": 18,
+        "uint32": 254133347,
+        "int32": 254133347,
+        "float32": 8.172950791323742e-30
+      },
+      {
+        "hex": "61096868",
+        "count": 23,
+        "uint32": 1628006504,
+        "int32": 1628006504,
+        "float32": 1.584204500797332e+20
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "absolute",
+    "offset": 192,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "dfe9b7c6",
+        "count": 23,
+        "uint32": 3756636102,
+        "int32": -538331194,
+        "float32": -3.3682294069755118e+19
+      },
+      {
+        "hex": "f1db7449",
+        "count": 18,
+        "uint32": 4057691209,
+        "int32": -237276087,
+        "float32": -2.1733695129184997e+30
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 0,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 4,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "ffffffff",
+        "count": 41,
+        "uint32": 4294967295,
+        "int32": -1,
+        "float32": null
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 8,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f000000",
+        "count": 41,
+        "uint32": 1056964608,
+        "int32": 1056964608,
+        "float32": 0.5
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 12,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3d4ccccd",
+        "count": 41,
+        "uint32": 1028443341,
+        "int32": 1028443341,
+        "float32": 0.05000000074505806
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 16,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "40a00000",
+        "count": 41,
+        "uint32": 1084227584,
+        "int32": 1084227584,
+        "float32": 5.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 20,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 24,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 28,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 32,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 36,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000010",
+        "count": 41,
+        "uint32": 16,
+        "int32": 16,
+        "float32": 2.2420775429197073e-44
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 40,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "1e76e228",
+        "count": 23,
+        "uint32": 511107624,
+        "int32": 511107624,
+        "float32": 1.3069899580386792e-20
+      },
+      {
+        "hex": "a54f0041",
+        "count": 18,
+        "uint32": 2773418049,
+        "int32": -1521549247,
+        "float32": -1.795447400314366e-16
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 44,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "468e3ce0",
+        "count": 23,
+        "uint32": 1183726816,
+        "int32": 1183726816,
+        "float32": 18206.4375
+      },
+      {
+        "hex": "a9e15b05",
+        "count": 18,
+        "uint32": 2850118405,
+        "int32": -1444848891,
+        "float32": -1.0007796593389587e-13
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 48,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "0f25c463",
+        "count": 18,
+        "uint32": 254133347,
+        "int32": 254133347,
+        "float32": 8.172950791323742e-30
+      },
+      {
+        "hex": "8edcdb8e",
+        "count": 23,
+        "uint32": 2396838798,
+        "int32": -1898128498,
+        "float32": -5.444561070748798e-30
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 52,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "b4495c68",
+        "count": 23,
+        "uint32": 3024706664,
+        "int32": -1270260632,
+        "float32": -1.87532009476854e-07
+      },
+      {
+        "hex": "f1db7449",
+        "count": 18,
+        "uint32": 4057691209,
+        "int32": -237276087,
+        "float32": -2.1733695129184997e+30
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 56,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 18,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3f2b851f",
+        "count": 23,
+        "uint32": 1059816735,
+        "int32": 1059816735,
+        "float32": 0.6700000166893005
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 60,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 64,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 68,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 72,
+    "distinct": 3,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 26,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3e947ae1",
+        "count": 1,
+        "uint32": 1049918177,
+        "int32": 1049918177,
+        "float32": 0.28999999165534973
+      },
+      {
+        "hex": "3f000000",
+        "count": 14,
+        "uint32": 1056964608,
+        "int32": 1056964608,
+        "float32": 0.5
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 76,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 28,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "3f000000",
+        "count": 13,
+        "uint32": 1056964608,
+        "int32": 1056964608,
+        "float32": 0.5
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 80,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 84,
+    "distinct": 4,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000001",
+        "count": 1,
+        "uint32": 1,
+        "int32": 1,
+        "float32": 1.401298464324817e-45
+      },
+      {
+        "hex": "00000200",
+        "count": 30,
+        "uint32": 512,
+        "int32": 512,
+        "float32": 7.174648137343064e-43
+      },
+      {
+        "hex": "00000201",
+        "count": 9,
+        "uint32": 513,
+        "int32": 513,
+        "float32": 7.188661121986312e-43
+      },
+      {
+        "hex": "00000280",
+        "count": 1,
+        "uint32": 640,
+        "int32": 640,
+        "float32": 8.96831017167883e-43
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 88,
+    "distinct": 2,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 18,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      },
+      {
+        "hex": "002dc3bc",
+        "count": 23,
+        "uint32": 2999228,
+        "int32": 2999228,
+        "float32": 4.2028135905599925e-39
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 92,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 96,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 100,
+    "distinct": 2,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3e5c28c3",
+        "count": 23,
+        "uint32": 1046227139,
+        "int32": 1046227139,
+        "float32": 0.2149992436170578
+      },
+      {
+        "hex": "3f30624e",
+        "count": 18,
+        "uint32": 1060135502,
+        "int32": 1060135502,
+        "float32": 0.6890000104904175
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 104,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000002",
+        "count": 41,
+        "uint32": 2,
+        "int32": 2,
+        "float32": 2.802596928649634e-45
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 108,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 112,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 41,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 116,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 41,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 120,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 124,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000002",
+        "count": 41,
+        "uint32": 2,
+        "int32": 2,
+        "float32": 2.802596928649634e-45
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 128,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 132,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 41,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 136,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 41,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 140,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 144,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 148,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 41,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 152,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 41,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 156,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 160,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 164,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 168,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3ecccccd",
+        "count": 41,
+        "uint32": 1053609165,
+        "int32": 1053609165,
+        "float32": 0.4000000059604645
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 172,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3ecccccd",
+        "count": 41,
+        "uint32": 1053609165,
+        "int32": 1053609165,
+        "float32": 0.4000000059604645
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 176,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 41,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "name_layout",
+    "reference": "name_end",
+    "offset": 180,
+    "distinct": 9,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "fffffd5a",
+        "count": 1,
+        "uint32": 4294966618,
+        "int32": -678,
+        "float32": null
+      },
+      {
+        "hex": "fffffe54",
+        "count": 1,
+        "uint32": 4294966868,
+        "int32": -428,
+        "float32": null
+      },
+      {
+        "hex": "fffffe7a",
+        "count": 1,
+        "uint32": 4294966906,
+        "int32": -390,
+        "float32": null
+      },
+      {
+        "hex": "fffffe7b",
+        "count": 1,
+        "uint32": 4294966907,
+        "int32": -389,
+        "float32": null
+      },
+      {
+        "hex": "fffffe7c",
+        "count": 1,
+        "uint32": 4294966908,
+        "int32": -388,
+        "float32": null
+      },
+      {
+        "hex": "fffffe7e",
+        "count": 17,
+        "uint32": 4294966910,
+        "int32": -386,
+        "float32": null
+      },
+      {
+        "hex": "fffffe7f",
+        "count": 1,
+        "uint32": 4294966911,
+        "int32": -385,
+        "float32": null
+      },
+      {
+        "hex": "fffffe80",
+        "count": 1,
+        "uint32": 4294966912,
+        "int32": -384,
+        "float32": null
+      },
+      {
+        "hex": "fffffe84",
+        "count": 17,
+        "uint32": 4294966916,
+        "int32": -380,
+        "float32": null
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 0,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "01000202",
+        "count": 1,
+        "uint32": 16777730,
+        "int32": 16777730,
+        "float32": 2.3511327551267076e-38
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 4,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000128",
+        "count": 1,
+        "uint32": 296,
+        "int32": 296,
+        "float32": 4.1478434544014585e-43
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 8,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00020000",
+        "count": 1,
+        "uint32": 131072,
+        "int32": 131072,
+        "float32": 1.8367099231598242e-40
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 12,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00002bb3",
+        "count": 1,
+        "uint32": 11187,
+        "int32": 11187,
+        "float32": 1.5676325920401729e-41
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 16,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "0000000f",
+        "count": 1,
+        "uint32": 15,
+        "int32": 15,
+        "float32": 2.1019476964872256e-44
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 20,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "41200000",
+        "count": 1,
+        "uint32": 1092616192,
+        "int32": 1092616192,
+        "float32": 10.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 24,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "42f00000",
+        "count": 1,
+        "uint32": 1123024896,
+        "int32": 1123024896,
+        "float32": 120.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 28,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 32,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 36,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3c23d70a",
+        "count": 1,
+        "uint32": 1008981770,
+        "int32": 1008981770,
+        "float32": 0.009999999776482582
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 40,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3c23d70a",
+        "count": 1,
+        "uint32": 1008981770,
+        "int32": 1008981770,
+        "float32": 0.009999999776482582
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 44,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 48,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3c4ccccd",
+        "count": 1,
+        "uint32": 1011666125,
+        "int32": 1011666125,
+        "float32": 0.012500000186264515
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 52,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3ed70a3d",
+        "count": 1,
+        "uint32": 1054280253,
+        "int32": 1054280253,
+        "float32": 0.41999998688697815
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 56,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "a8101011",
+        "count": 1,
+        "uint32": 2819624977,
+        "int32": -1475342319,
+        "float32": -7.997089623813184e-15
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 60,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 64,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 1,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 68,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 72,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 76,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3eb33333",
+        "count": 1,
+        "uint32": 1051931443,
+        "int32": 1051931443,
+        "float32": 0.3499999940395355
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 80,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 84,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 1,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 88,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 92,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 96,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 100,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 104,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 108,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 112,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 116,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 120,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "bed1eb85",
+        "count": 1,
+        "uint32": 3201428357,
+        "int32": -1093538939,
+        "float32": -0.4099999964237213
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 124,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 128,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f0a3d71",
+        "count": 1,
+        "uint32": 1057635697,
+        "int32": 1057635697,
+        "float32": 0.5400000214576721
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 132,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 136,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 1,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 140,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 144,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f4f5c29",
+        "count": 1,
+        "uint32": 1062165545,
+        "int32": 1062165545,
+        "float32": 0.8100000023841858
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 148,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3dcccccd",
+        "count": 1,
+        "uint32": 1036831949,
+        "int32": 1036831949,
+        "float32": 0.10000000149011612
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 152,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f800000",
+        "count": 1,
+        "uint32": 1065353216,
+        "int32": 1065353216,
+        "float32": 1.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 156,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000010",
+        "count": 1,
+        "uint32": 16,
+        "int32": 16,
+        "float32": 2.2420775429197073e-44
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 160,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "de924605",
+        "count": 1,
+        "uint32": 3734128133,
+        "int32": -560839163,
+        "float32": -5.270058737732682e+18
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 164,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "e3458c39",
+        "count": 1,
+        "uint32": 3812985913,
+        "int32": -481981383,
+        "float32": -3.644112689759764e+21
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 168,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "eec7df2b",
+        "count": 1,
+        "uint32": 4006076203,
+        "int32": -288891093,
+        "float32": -3.0928655236990247e+28
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 172,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "5e22dbdf",
+        "count": 1,
+        "uint32": 1579342815,
+        "int32": 1579342815,
+        "float32": 2.9338046112842383e+18
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 176,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000010",
+        "count": 1,
+        "uint32": 16,
+        "int32": 16,
+        "float32": 2.2420775429197073e-44
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 180,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "c89e965e",
+        "count": 1,
+        "uint32": 3365836382,
+        "int32": -929130914,
+        "float32": -324786.9375
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 184,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "4c9995c5",
+        "count": 1,
+        "uint32": 1285133765,
+        "int32": 1285133765,
+        "float32": 80522792.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 188,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "61096868",
+        "count": 1,
+        "uint32": 1628006504,
+        "int32": 1628006504,
+        "float32": 1.584204500797332e+20
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 192,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "dfe9b7c6",
+        "count": 1,
+        "uint32": 3756636102,
+        "int32": -538331194,
+        "float32": -3.3682294069755118e+19
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 196,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00026862",
+        "count": 1,
+        "uint32": 157794,
+        "int32": 157794,
+        "float32": 2.211164898796702e-40
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 200,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 204,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "ffffffff",
+        "count": 1,
+        "uint32": 4294967295,
+        "int32": -1,
+        "float32": null
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 208,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f000000",
+        "count": 1,
+        "uint32": 1056964608,
+        "int32": 1056964608,
+        "float32": 0.5
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 212,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3d4ccccd",
+        "count": 1,
+        "uint32": 1028443341,
+        "int32": 1028443341,
+        "float32": 0.05000000074505806
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 216,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "40a00000",
+        "count": 1,
+        "uint32": 1084227584,
+        "int32": 1084227584,
+        "float32": 5.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 220,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 224,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 228,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 232,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 236,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000010",
+        "count": 1,
+        "uint32": 16,
+        "int32": 16,
+        "float32": 2.2420775429197073e-44
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 240,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "1e76e228",
+        "count": 1,
+        "uint32": 511107624,
+        "int32": 511107624,
+        "float32": 1.3069899580386792e-20
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 244,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "468e3ce0",
+        "count": 1,
+        "uint32": 1183726816,
+        "int32": 1183726816,
+        "float32": 18206.4375
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 248,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "8edcdb8e",
+        "count": 1,
+        "uint32": 2396838798,
+        "int32": -1898128498,
+        "float32": -5.444561070748798e-30
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 252,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "b4495c68",
+        "count": 1,
+        "uint32": 3024706664,
+        "int32": -1270260632,
+        "float32": -1.87532009476854e-07
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 256,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3f2b851f",
+        "count": 1,
+        "uint32": 1059816735,
+        "int32": 1059816735,
+        "float32": 0.6700000166893005
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 260,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 264,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 268,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 272,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 276,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 280,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 284,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "00000001",
+        "count": 1,
+        "uint32": 1,
+        "int32": 1,
+        "float32": 1.401298464324817e-45
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 288,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "002dc3bc",
+        "count": 1,
+        "uint32": 2999228,
+        "int32": 2999228,
+        "float32": 4.2028135905599925e-39
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 292,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 296,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "00000000",
+        "count": 1,
+        "uint32": 0,
+        "int32": 0,
+        "float32": 0.0
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 300,
+    "distinct": 1,
+    "float32_plausible": true,
+    "values": [
+      {
+        "hex": "3e5c28c3",
+        "count": 1,
+        "uint32": 1046227139,
+        "int32": 1046227139,
+        "float32": 0.2149992436170578
+      }
+    ]
+  },
+  {
+    "group": "unclassified_size_308",
+    "reference": "absolute",
+    "offset": 304,
+    "distinct": 1,
+    "float32_plausible": false,
+    "values": [
+      {
+        "hex": "fffffed0",
+        "count": 1,
+        "uint32": 4294966992,
+        "int32": -304,
+        "float32": null
+      }
+    ]
+  }
+]
