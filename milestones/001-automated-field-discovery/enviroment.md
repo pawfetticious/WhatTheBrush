@@ -6,16 +6,20 @@
 - project: WhatTheBrush
 - experiment: 019
 - milestone: 001 — automated field discovery
-- platform: Microsoft Windows
-- python version: 3.11.3 (verify locally)
-- repository revision: TODO
+- operating system: Windows 10
+- OS build: `10.0.19045.7846`
+- Python: `3.11.3`
+- repository revision: pending identification
 
-## dependencies
+## verified dependency versions
 
-- Pillow
-- pyzbar
-- qrcode
-- Python standard library
+| dependency | version |
+|---|---|
+| Pillow | 13.0.0 |
+| pyzbar | 0.1.9 |
+| qrcode | 8.2 |
+
+dependency versions were obtained directly from the local python environment using `pip show`.
 
 ## execution
 
@@ -46,17 +50,28 @@ all samples used the same brush, named `TEST 016`, with minimum thickness as the
 - `output019/decoded/`
 - `output019/results.json`
 
+## observed results
+
+- successfully decoded samples: 4/4
+- decompressed size: 390 bytes per sample
+- changed offsets: `0x98` nd `0x99`
+- candidate field: big-endian float32 at `0x98`
+- recovered values: 1.0, 5.0, 10.0 nd 15.0
+- unchanged bytes: 388/390
+
 ## reproducibility notes
 
-all four samples were successfully decoded into 390-byte binary structures.
+the analyzer successfully identified a previously unmapped candidate field through automated binary comparison.
 
-the analyzer identified a candidate float32 field at `0x98` through binary comparison without requiring its registration in the known field parser.
-
-write-back validation is pending.
+write-back validation remains pending.
 
 ## laboratory conditions
 
-- pip: adequately supplied with biscuits nd tea
-- tweek: experiencing computational anxiety
-- pipsa: chief nap officer
-- hexadecimal misinformation: prohibited
+| component | status |
+|---|---|
+| pip | adequately supplied with biscuits nd tea |
+| tweek | computational anxiety |
+| pipsa | sleep mode |
+| cartman | questionable corporate management |
+| hexadecimal misinformation | prohibited |
+
