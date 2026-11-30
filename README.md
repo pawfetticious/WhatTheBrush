@@ -57,7 +57,7 @@ these initial observations are partially based on previous research and still ne
 - 🟡 the exact structure nd length of the **IPBZ** header. (8-byte header observed, 2 variants identified; experiments 008–008-B.)
 - 🟢 where the compressed data actually begins. (offset `0x08`, raw DEFLATE; experiment 008.)
 - 🟡 whether the header stores the compressed or decompressed data size. (no direct size relationship observed in the external header; internal length fields identified in experiment 009.)
-- ⚪ whether the compressed data contains a checksum or any kind of integrity verification.
+- 🟡 whether the compressed data contains a checksum or any kind of integrity verification. (modified payload accepted with unchanged header; additional integrity mechanisms remain unverified.)
 
 #### binary structure
 
@@ -97,7 +97,7 @@ these initial observations are partially based on previous research and still ne
 #### encoding, decoding nd validation
 
 - 🟡 whether exporting the exact same brush twice produces identical binary data. (identical sample hashes observed; controlled export test pending reverification.)
-- ⚪ whether modifying and recompressing the binary data produces a valid, importable brush qr.
+- 🟢 whether modifying and recompressing the binary data produces a valid, importable brush qr. (confirmed in experiment 012.)
 - 🟢 whether importing and re-exporting a brush changes its binary representation. (changes observed in the candidate instance identifier; experiments 006–007.)
 
 oh god what did i get myself into.
