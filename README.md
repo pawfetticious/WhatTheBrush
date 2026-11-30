@@ -287,4 +287,4 @@ third-party resources remain subject to their respective licenses.
 
 made by rory.
 
-all of this because i wanted some cool brushes in my drawing progra
+all of this because i wanted some cool brushes in my drawing program
