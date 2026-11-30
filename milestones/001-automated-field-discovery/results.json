@@ -1,0 +1,80 @@
+{
+  "samples": [
+    {
+      "sample": "MIN1.png",
+      "size": 390,
+      "sha256": "fe8da299530627d96d8095a9cb17bbb096619e46f23f9f6d3a9fb24b32b800ff",
+      "header": "4950425a00022344",
+      "fields": {
+        "thickness": 25.0,
+        "maximum_thickness": 200.0,
+        "initial_thickness": 1.0,
+        "initial_opacity": 1.0
+      }
+    },
+    {
+      "sample": "MIN10.png",
+      "size": 390,
+      "sha256": "74f901eadef06171ba0d8cc3b0c30648fcfd731129e841bf4fc806eccfc28353",
+      "header": "4950425a00022344",
+      "fields": {
+        "thickness": 25.0,
+        "maximum_thickness": 200.0,
+        "initial_thickness": 1.0,
+        "initial_opacity": 1.0
+      }
+    },
+    {
+      "sample": "MIN15.png",
+      "size": 390,
+      "sha256": "bfea7189ba984ef26a9911b4b7a665984376302b33f5d15c6b8098c32714ccc5",
+      "header": "4950425a00022344",
+      "fields": {
+        "thickness": 25.0,
+        "maximum_thickness": 200.0,
+        "initial_thickness": 1.0,
+        "initial_opacity": 1.0
+      }
+    },
+    {
+      "sample": "MIN5.png",
+      "size": 390,
+      "sha256": "f4748dbddf911ddecb1ae85c46870fbe40303e57152fdad5fa986bac1b397762",
+      "header": "4950425a00022344",
+      "fields": {
+        "thickness": 25.0,
+        "maximum_thickness": 200.0,
+        "initial_thickness": 1.0,
+        "initial_opacity": 1.0
+      }
+    }
+  ],
+  "changed_offsets": [
+    "0x98",
+    "0x99"
+  ],
+  "equal_lengths": true,
+  "candidate_windows": [
+    {
+      "offset": "0x98",
+      "hex": [
+        "3f800000",
+        "41200000",
+        "41700000",
+        "40a00000"
+      ],
+      "float32": [
+        1.0,
+        10.0,
+        15.0,
+        5.0
+      ],
+      "uint32": [
+        1065353216,
+        1092616192,
+        1097859072,
+        1084227584
+      ]
+    }
+  ]
+}
