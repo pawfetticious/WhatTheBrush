@@ -168,6 +168,25 @@ this modification preserves the total length of the decompressed binary.
 
 other brush parameter offsets remain under investigation.
 
+### 6.4. boolean nd bit flags
+
+experiment 014 identified multiple toggle-related bit changes within the same byte.
+
+| offset | mask | bit | candidate parameter |
+|---|---|---:|---|
+| `0x3B` | `0x01` | 0 | antialiasing |
+| `0x3B` | `0x02` | 1 | rotation following |
+| `0x3B` | `0x04` | 2 | saturation |
+| `0x125` | `0x01` | 0 | opacity reduction |
+
+the associations are based on consecutive comparisons of apparently cumulative parameter changes.
+
+the combined sample contained an additional numerical change at `0x2C`.
+
+independent toggle validation nd external modification remain pending.
+
+offsets located after variable-length fields may depend on the brush name length.
+
 ## 7. strings nd metadata
 
 preliminary experiments suggest:
