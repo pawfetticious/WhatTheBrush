@@ -1,4 +1,4 @@
-# tuik 023 — mysterious sixteen-byte things
+# experiment 023 — mysterious sixteen-byte things
 
 **status:** resource correlation identified
 
