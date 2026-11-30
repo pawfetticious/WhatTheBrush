@@ -6,7 +6,7 @@
 
 ## objective
 
-determine whether the numerical pattern identifier discovered in tuik 020 can be modified directly within the decompressed IPBZ data to change a brush's pattern.
+determine whether the numerical pattern identifier discovered in experiment 020 can be modified directly within the decompressed IPBZ data to change a brush's pattern.
 
 ## hypothesis
 
@@ -68,4 +68,4 @@ this experiment extends the findings of milestone 002 by demonstrating practical
 .
 - cartman: claiming ownership of the discovery despite contributing absolutely nothing to the iced tea budget.
 
-**three bytes. one successful conversion. another victorious tuik.**
+**three bytes. one successful conversion. another victorious experiment.**
