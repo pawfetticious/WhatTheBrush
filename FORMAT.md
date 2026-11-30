@@ -85,7 +85,8 @@ all offsets below refer to the decompressed data.
 | `0x0C` | 4 | uint32 BE | candidate instance identifier |
 | `0x10` | 4 | uint32 BE | candidate base brush identifier |
 | `0x1C` | 4 | Float32 BE | Initial thickness | Percentage / 100 | Experiment 016 |
-  | 0x14 | 4 | Float32 BE | Absolute brush thickness | Pixels | Confirmed through reimport (017) |
+ | 0x14 | 4 | Float32 BE | Absolute brush thickness | Pixels | Confirmed through reimport (017) |
+ | 0x18 | 4 | Float32 BE | Maximum brush thickness | Pixels | Confirmed through reimport (018) |
 ### 4.1. instance identifier
 
 observations suggest that the field at `0x0C` identifies a brush instance.
