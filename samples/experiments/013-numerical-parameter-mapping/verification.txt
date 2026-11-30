@@ -1,0 +1,8 @@
+baseline: angle, spacing, pattern opacity = (0.0, 0.2199999988079071, 1.0); changed bytes vs previous: []
+spacing50: angle, spacing, pattern opacity = (0.0, 0.5, 1.0); changed bytes vs previous: ['0x30', '0x31', '0x32', '0x33']
+spacing75: angle, spacing, pattern opacity = (0.0, 0.75, 1.0); changed bytes vs previous: ['0x31']
+angle80: angle, spacing, pattern opacity = (80.0, 0.75, 1.0); changed bytes vs previous: ['0x2c', '0x2d']
+angle180: angle, spacing, pattern opacity = (180.0, 0.75, 1.0); changed bytes vs previous: ['0x2c', '0x2d']
+pattern50: angle, spacing, pattern opacity = (180.0, 0.75, 0.5); changed bytes vs previous: ['0x35']
+pattern75: angle, spacing, pattern opacity = (180.0, 0.75, 0.75); changed bytes vs previous: ['0x35']
+7/7 decoded; length checks passed
