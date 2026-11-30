@@ -59,5 +59,3 @@ Compatibility across different brush types and ibisPaint versions remains unveri
 this experiment was originally supposed to investigate absolute brush thickness but i accidentally modified the initial thickness instead.
 
 task failed successfully.
-
-also known internally as espermito 016. dont ask.
