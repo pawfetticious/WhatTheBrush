@@ -332,4 +332,19 @@ WhatTheBrush is an independent research project nd is not affiliated with ibis i
 
 the bytes will eventually confess.
 
-UPDATE: THE BYTES ARE STARTING TO CONFESS.
+## Automated binary inference
+
+Experiment 015 introduces `tools/infer.py`, a statistical analysis tool designed to identify potential structures within decoded IPBZ samples.
+
+The tool provides:
+
+- SHA-256-based sample deduplication.
+- Structural validation.
+- Candidate numerical fields.
+- Constant byte regions.
+- Potential bit flags.
+- Candidate length-prefixed strings.
+
+Generated reports are available in `samples/experiments/015-predictive-binary-mapping/`.
+
+Inferred fields are considered experimental hypotheses until validated through controlled parameter changes and successful import tests.
