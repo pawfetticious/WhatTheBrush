@@ -1,0 +1,50 @@
+{
+  "toothbrush-original.bin": {
+    "size": 316,
+    "block44_found": false,
+    "block44_offset": null,
+    "ends_with_block44": false,
+    "ends_with_block76": false,
+    "tail_hex": "000000000000000000000010a54f0041a9e15b050f25c463f1db744900000000000000000000000000000000000000000000000000000000000000000000000000000000000000003f30624e"
+  },
+  "toothbrush-new.bin": {
+    "size": 392,
+    "block44_found": true,
+    "block44_offset": 312,
+    "ends_with_block44": false,
+    "ends_with_block76": true,
+    "tail_hex": "00000002000000003f8000003f8000000000000000000002000000003f8000003f80000000000000000000003f8000003f8000000000000000000000000000003ecccccd3ecccccd00000000"
+  },
+  "butchpup-original.bin": {
+    "size": 366,
+    "block44_found": true,
+    "block44_offset": 318,
+    "ends_with_block44": true,
+    "ends_with_block76": false,
+    "tail_hex": "000000000000000000000000000002000000000000000000000000003f31eb8500000002000000003f8000003f8000000000000000000002000000003f8000003f8000000000000000000000"
+  },
+  "butchpup-new.bin": {
+    "size": 398,
+    "block44_found": true,
+    "block44_offset": 318,
+    "ends_with_block44": false,
+    "ends_with_block76": true,
+    "tail_hex": "00000002000000003f8000003f8000000000000000000002000000003f8000003f80000000000000000000003f8000003f8000000000000000000000000000003ecccccd3ecccccd00000000"
+  },
+  "toe-original.bin": {
+    "size": 322,
+    "block44_found": false,
+    "block44_offset": null,
+    "ends_with_block44": false,
+    "ends_with_block76": false,
+    "tail_hex": "000000000000000000000010a54f0041a9e15b050f25c463f1db744900000000000000000000000000000000be851eb80000000000000000000000000000000000000000000000003e09374c"
+  },
+  "toe-new.bin": {
+    "size": 398,
+    "block44_found": true,
+    "block44_offset": 318,
+    "ends_with_block44": false,
+    "ends_with_block76": true,
+    "tail_hex": "00000002000000003f8000003f8000000000000000000002000000003f8000003f80000000000000000000003f8000003f8000000000000000000000000000003ecccccd3ecccccd00000000"
+  }
+}
