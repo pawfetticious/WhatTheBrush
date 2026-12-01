@@ -225,4 +225,4 @@ made by rory.
 all of this because i wanted some cool brushes in my drawing program
 ## latest milestone — H005
 
-synthetic pressure curves successfully imported. next: historical layout migration. pip gets another biscuit.
+synthetic pressure curves successfully imported. next: historical layout migration.
