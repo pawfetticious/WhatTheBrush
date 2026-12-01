@@ -134,4 +134,3 @@ if you are one of the original creators and would like to correct an attribution
 
 thank you for indirectly contributing to IPBZ format research!
 
-— the WhatTheBrush research team & princess kenny 👑
