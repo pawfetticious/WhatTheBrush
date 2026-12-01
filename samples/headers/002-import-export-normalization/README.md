@@ -112,6 +112,26 @@ by comparing original and normalized structures, we may identify:
 compare the original and normalized binary structures to locate inserted, removed and modified regions.
 
 
-*craig refuses to elaborate.*
+## sample credits
 
-*long live princess kenny.*
+special thanks to the original brush creators whose work made this experiment possible.
+
+| brush | source |
+|---|---|
+| Toothbrush | [Pinterest post](https://id.pinterest.com/pin/1015843259741783353/) |
+| butchpup lineart | [Pinterest post](https://mx.pinterest.com/pin/1086986060091159643/) |
+| toe tickler 2000 | [Pinterest post](https://mx.pinterest.com/pin/1015702522220124117/) |
+
+these brushes are used as research samples for binary format analysis and software interoperability.
+
+all rights remain with their respective creators. WhatTheBrush does not claim ownership of these brushes or their accompanying artwork.
+
+the project's MIT license does not extend to third-party brush samples or artwork.
+
+original creator attribution is pending verification. the links above document where the research samples were obtained.
+
+if you are one of the original creators and would like to correct an attribution or request removal, please open an issue.
+
+thank you for indirectly contributing to IPBZ format research!
+
+— the WhatTheBrush research team & princess kenny 👑
